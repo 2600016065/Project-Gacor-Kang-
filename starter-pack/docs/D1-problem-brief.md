@@ -13,7 +13,7 @@
 
 - **Nama unit usaha**: Cleanwave Laundry
 - **Jenis usaha / layanan**: Laundry
-- **Lokasi**: 
+- **Lokasi**: 599J+CWH, Jl. Potronanggan, Kragilan, Tamanan, Kec. Banguntapan, Kabupaten Bantul, Daerah Istimewa Yogyakarta 55191
 - **Deskripsi singkat operasional**: [apa yang dilakukan, siapa pengguna, kapan beroperasi]
 - **Narahubung / pemilik**: [nama, jabatan, kontak]
 

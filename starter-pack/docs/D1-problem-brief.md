@@ -1,6 +1,6 @@
 # D1 — Problem Brief
 
-**Project**: Digital Problem Framing Mini Project — [Nama Unit Usaha]
+**Project**: Digital Problem Framing Mini Project — Cleanwave Laundry
 **Tim**: [Nama anggota] | **Tanggal**: [DD/MM/YYYY] | **Versi**: [v1.0]
 **Template**: TPL-01
 

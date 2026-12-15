@@ -1,7 +1,7 @@
 # D1 — Problem Brief
 
 **Project**: Digital Problem Framing Mini Project — Cleanwave Laundry
-**Tim**: [Nama anggota] | **Tanggal**: [DD/MM/YYYY] | **Versi**: [v1.0]
+**Tim**: Satria Lutfian Hafid Atallah_2615016092 | Arbain Royyan_2600016065 | Clearesta Zaky Edel Irawan_2600016073 | Muhammad ilham_2600016063 | Sebastianus mita betekeneng_2600016086	build | **Tanggal**: 16/10/2026 | **Versi**: [v1.0]
 **Template**: TPL-01
 
 > **Petunjuk**: Hapus teks dalam `[...]` dan huruf miring setelah diisi.
@@ -11,9 +11,9 @@
 
 ## 1. Profil Organisasi / Unit Usaha
 
-- **Nama unit usaha**: [nama]
-- **Jenis usaha / layanan**: [mis. kantin kampus, warung, koperasi, unit layanan kampus]
-- **Lokasi**: [lokasi]
+- **Nama unit usaha**: Cleanwave Laundry
+- **Jenis usaha / layanan**: Laundry
+- **Lokasi**: 
 - **Deskripsi singkat operasional**: [apa yang dilakukan, siapa pengguna, kapan beroperasi]
 - **Narahubung / pemilik**: [nama, jabatan, kontak]
 

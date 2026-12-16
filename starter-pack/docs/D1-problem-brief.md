@@ -48,7 +48,7 @@
 - Observasi lapangan tanggal 16 / 10 / 2026
 - Wawancara pemilik tanggal 11 / 11 / 2026
 - Wawancara Karyawan tanggal 16 / 10 / 2026
-- 
+
 
 ---
 

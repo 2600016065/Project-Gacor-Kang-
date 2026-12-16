@@ -38,8 +38,11 @@
 
 ## 5. Pernyataan Kebutuhan Awal (ringkasan ke D2)
 
-- Kebutuhan inti yang akan dijawab prototipe: [3–5 butir]
-
+- Kebutuhan inti yang akan dijawab prototipe:
+  1. prototype pencatatan stok barang harian (Membuat rancangan awal sistem  penambahan pencatatan & pengelolaan stock harian)
+  2. Pemantauan pesanan terlambat (Meningkatkan efektivitas pengawasan pekerjaan)
+  3. SOP operasional laundry (Mudah diterapkan dan sesuai kebutuhan operasional)
+     
 ## 6. Daftar Rujukan / Bukti
 
 - Observasi lapangan tanggal 16 / 10 / 2026

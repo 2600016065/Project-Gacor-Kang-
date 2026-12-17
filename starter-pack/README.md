@@ -1,23 +1,23 @@
-# [NAMA TIM] — Digital Problem Framing Mini Project
+# Gacor Kang — Digital Problem Framing Mini Project
 
 ## Tim
 
 | Nama | NIM | Phase Lead untuk Fase |
 |---|---|---|
-| Sebastianus mita betekeneng | [2600016086] | Discover, Build |
-| Arbain Royyan | [2600016065] | Frame, Test |
-| Clearesta Zaky Edel Irawan | [2600016073] | Define, Communicate |
-| Muhammad ilham | [2600016063] | Design, Reflect |
-| Satria lutfian hafid atallah | [2615016092] |
+| Satria Lutfian Hafid Atallah | 2615016092 | Discover, communicate |
+| Arbain Royyan | 2600016065 | Frame, Test |
+| Clearesta Zaky Edel Irawan | 2600016073 | Define, Reflect |
+| Muhammad ilham | 2600016063 | Design |
+| Sebastianus mita betekeneng | 2600016086 |
 
 > **Aturan**: Tim memakai **rotating phase lead** — tidak ada peran permanen. Setiap anggota memimpin minimal satu fase. Jadwal fase awal ditetapkan di WS01 dan dapat disesuaikan sepanjang semester.
 
 ## Objek Studi
 
-- **Nama Unit Usaha**: [Cleanwave laundry]
-- **Lokasi**: [Jl. Ptronanggan, Kragilan, Tamanan, Kec Banguntapan, Kabupaten Bantul]
-- **Pemilik**: [Cleanwave]
-- **Jenis Usaha**: [Laundry]
+- **Nama Unit Usaha**: Cleanwave laundry
+- **Lokasi**: Jl. Ptronanggan, Kragilan, Tamanan, Kec Banguntapan, Kabupaten Bantul
+- **Pemilik**: Esa Saputra
+- **Jenis Usaha**: Laundry
 
 ## Driving Question
 

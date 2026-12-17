@@ -41,7 +41,7 @@ Petakan solusi Anda ke dalam 4 lapisan arsitektur terintegrasi:
 
 #### **3\. SPESIFIKASI IPO (INPUT \- PROCESSING \- OUTPUT \- STORAGE \- CONTROL)**
 
-##### **Fitur Fungsional Utama 1: transaksi penerimaan cucian baru & penerbitan nota** 
+##### **Fitur Fungsional Utama 1: Pemantauan Stok Harian & PeringatanPemantauan Stok Harian & Peringatan** 
 
 * **Input**: id karyawan, tanggal, id barang, jumlah fisik.  
 * **Processing**: cek input, simpan stok, bandingkan dengan stok minimum. Kalau jumlah ≤ minimum, statusnya "Menipis" dan sistem membuat peringatan. Kalau tidak, statusnya "Aman".  
@@ -49,7 +49,7 @@ Petakan solusi Anda ke dalam 4 lapisan arsitektur terintegrasi:
 * **Storage**: stok harian dan stok terakhir diperbarui, peringatan baru disimpan.  
 * **Control (Error Handling)**: kalau id tidak terdaftar atau jumlah kurang dari 0, input ditolak dan diminta isi ulang. Barang yang sudah punya peringatan aktif tidak dibuatkan peringatan lagi.
 
-##### **Fitur Fungsional Utama 2: rekapitulasi laporan laba & pengambilan cucian harian** 
+##### **Fitur Fungsional Utama 2: Pemantauan Stok Harian & Peringatan** 
 
 * **Input**: id peringatan, keputusan (setuju/tunda), jumlah beli (kalau setuju), alasan (kalau tunda).  
 * **Processing**: cek peringatan masih menunggu, lalu ubah statusnya jadi "Disetujui" atau "Ditunda".  
@@ -81,7 +81,6 @@ MULAI
     stokFisik ← PERIKSA_STOK_FISIK()
 
    
-MULAI
   // ===== KARYAWAN =====
   // 1. Periksa stok fisik setiap outlet buka
   BACA stok_fisik

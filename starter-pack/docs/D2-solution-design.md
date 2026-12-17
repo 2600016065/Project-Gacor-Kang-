@@ -13,7 +13,7 @@
 
 | # | User Story | Prioritas |
 |---|---|---|
-| 1 | Sebagai pemilik saya ingin Mencatat jumlah stok fisik deterjen, pewangi, parfum, dan plastik setiap hari. sehingga [manfaat] | [Tinggi/Sedang/Rendah] |
+| 1 | Sebagai pemilik saya ingin Mencatat jumlah stok fisik deterjen, pewangi, parfum, dan plastik setiap hari. sehingga Jumlah stok akhir selalu terpantau dan tidak ada lagi kehabisan stok mendadak. | [Tinggi] |
 | 2 | | |
 | 3 | | |
 | 4 | *(tambah jika perlu)* | |

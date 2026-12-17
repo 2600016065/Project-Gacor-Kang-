@@ -68,7 +68,7 @@ Susun kriteria penerimaan terstruktur untuk **User Story 1** (mencakup Skenario 
 * **Ketika (*When*)**: Karyawan mengisi jumlah stok fisik setiap barang lalu menekan "Simpan".  
 * **Maka (*Then*)**: Sistem menyimpan catatan beserta tanggal dan nama pencatat, memperbarui stok akhir, dan menampilkan pesan "Stok berhasil dicatat".
 
-#### **Skenario 1B: Penanganan Pembayaran Kurang / Eror (Exception Path)**
+#### **Skenario 1B: Penanganan Input Stok Tidak Valid (Exception Path)**
 
 * **Diberikan (*Given*)**: Karyawan berada di halaman pencatatan stok harian.  
 * **Ketika (*When*)**: Karyawan mengosongkan jumlah salah satu barang atau memasukkan angka negatif, lalu menekan "Simpan".  

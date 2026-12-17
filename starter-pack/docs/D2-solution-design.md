@@ -1,7 +1,7 @@
 # D2 — System & Solution Design
 
 **Project**: Digital Problem Framing Mini Project — Cleanwave Laundry
-**Tim**:  | **Tanggal**: [DD/MM/YYYY] | **Versi**: [v1.0]
+**Tim**: Gacor Kang | **Tanggal**: 16/10/2026 | **Versi**: [v1.0]
 **Template**: TPL-02
 
 > **Petunjuk**: Hapus teks dalam `[...]` setelah diisi.

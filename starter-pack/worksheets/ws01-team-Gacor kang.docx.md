@@ -105,7 +105,7 @@ Learning Moment: **Discover (Minggu 1\)**
 | 2 | \[Arbain Royyan Zein Alhadad\] | \[2600016065\] | Phase Lead 2 (Frame) & Phase Lead 6 (Test) | \[ Disetujui \] |
 | 3 | \[Clearesta Zaky Edel Irawan\] | \[2600016073\] | Phase Lead 3 (Define) & Phase Lead 8 (reflect) | \[ Disetujui \] |
 | 4 | \[Muhammad Ilham\] | \[2600016063\] | Phase Lead 4 (Design) | \[ Disetujui \] |
-| 5 | \[Sebastianus Mita Betekeneng\] | \[2600016086\] | Phase Lead 2 (build) | \[ Disetujui \] |
+| 5 | \[Sebastianus Mita Betekeneng\] | \[2600016086\] | Phase Lead 5 (build) | \[ Disetujui \] |
 
 **Tanggal Pengesahan**: \[14/09/2026\]  
 **Dosen Pengampu / Coach**: \[Imam Azhari S.Si., M.Cs.\]

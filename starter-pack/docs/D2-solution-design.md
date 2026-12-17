@@ -40,7 +40,7 @@
 
 ### 4.1 Konsep Solusi (ringkasan)
 
-_[Satu paragraf bagaimana prototipe menjawab masalah dari D1]_
+CleanWave Laundry kadang kehabisan bahan secara mendadak karena stok akhirnya tidak diketahui. Kami merancang aplikasi manajemen stok digital. Karyawan mencatat stok setiap hari, lalu sistem membandingkannya dengan batas minimum. Kalau stok menipis, pemilik mendapat peringatan dan memutuskan beli sekarang atau ditunda. Barang yang dibeli dicek dengan nota, kemudian stok masuk dan biayanya dicatat.
 
 ### 4.2 Peta Komponen (IPO)
 
@@ -50,10 +50,10 @@ Input  ──▶  Proses  ──▶  Output
   └───── Data/Penyimpanan ────┘
 ```
 
-- **Input**: [apa data yang masuk]
-- **Proses**: [apa yang dilakukan sistem]
-- **Output**: [apa hasil yang keluar]
-- **Data/Penyimpanan**: [di mana data disimpan, mis. file CSV]
+- **Input**: ID karyawan, tanggal, ID barang, jumlah stok fisik, keputusan pemilik (setuju/tunda), jumlah beli atau alasan tunda, jumlah stok masuk, dan biaya pembelian.
+- **Proses**: cek input, simpan stok, bandingkan dengan batas minimum, buat peringatan, catat keputusan, dan perbarui stok.
+- **Output**: pesan tersimpan/ditolak, status stok (Aman/Menipis), peringatan ke pemilik, status pembelian, dan riwayat pengeluaran.
+- **Data/Penyimpanan**: tabel Barang, Stok Harian, Peringatan, Pembelian, dan Pengguna.
 
 ### 4.3 Flowchart & Pseudocode
 

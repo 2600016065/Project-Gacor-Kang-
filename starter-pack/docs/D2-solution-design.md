@@ -40,7 +40,7 @@
 
 ### 4.1 Konsep Solusi (ringkasan)
 
-CleanWave Laundry kadang kehabisan bahan secara mendadak karena stok akhirnya tidak diketahui. Kami merancang aplikasi manajemen stok digital. Karyawan mencatat stok setiap hari, lalu sistem membandingkannya dengan batas minimum. Kalau stok menipis, pemilik mendapat peringatan dan memutuskan beli sekarang atau ditunda. Barang yang dibeli dicek dengan nota, kemudian stok masuk dan biayanya dicatat.
+CleanWave Laundry kadang kehabisan bahan secara mendadak karena stok akhirnya tidak diketahui. Kami merancang prototype manajemen stok digital. Karyawan mencatat stok setiap hari, lalu sistem membandingkannya dengan batas minimum. Kalau stok menipis, pemilik mendapat peringatan dan memutuskan beli sekarang atau ditunda. Barang yang dibeli dicek dengan nota, kemudian stok masuk dan biayanya dicatat.
 
 ### 4.2 Peta Komponen (IPO)
 

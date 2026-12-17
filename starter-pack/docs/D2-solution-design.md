@@ -13,8 +13,8 @@
 
 | # | User Story | Prioritas |
 |---|---|---|
-| 1 | Sebagai pemilik saya ingin Mencatat jumlah stok fisik deterjen, pewangi, parfum, dan plastik setiap hari. sehingga Jumlah stok akhir selalu terpantau dan tidak ada lagi kehabisan stok mendadak. | [Tinggi] |
-| 2 | | |
+| 1 | sebagai Pemilik / Staf Operasional Laundry, saya ingin menambah dan memperbarui status pencatatan stok harian, sehingga Staf dapat menyatukan jumlah stok harian dengan jelas sehingga masalah kehabisan stok secara tiba-tiba bisa teratasi | Tinggi |
+| 2 |  | |
 | 3 | | |
 | 4 | *(tambah jika perlu)* | |
 

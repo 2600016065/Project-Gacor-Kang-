@@ -14,17 +14,18 @@
 | # | User Story | Prioritas |
 |---|---|---|
 | 1 | sebagai Pemilik / Staf Operasional Laundry, saya ingin menambah dan memperbarui status pencatatan stok harian, sehingga Staf dapat menyatukan jumlah stok harian dengan jelas sehingga masalah kehabisan stok secara tiba-tiba bisa teratasi | Tinggi |
-| 2 |  | |
-| 3 | | |
-| 4 | *(tambah jika perlu)* | |
+| 2 | Sebagai pemilik, saya ingin mendapat peringatan saat stok menipis lalu memilih setuju atau tunda beli, sehingga pembelian bisa direncanakan sebelum stok habis | Tinggi |
+| 3 | Sebagai pemilik/karyawan, saya ingin melihat status dan tenggat pesanan beserta penanda yang berpotensi terlambat, sehingga pesanan itu bisa didahulukan | Sedang |
 
 ## 2. Kriteria Penerimaan
 
 | # | Kriteria Penerimaan (terukur & dapat diuji) |
 |---|---|
-| 1 | [Kondisi yang dapat diperiksa, mis. "sistem menampilkan total dalam < 2 detik"] |
-| 2 | |
-| 3 | |
+| 1 | Saat karyawan mengisi semua stok lalu menekan "Simpan", sistem menyimpan data beserta tanggal dan nama pencatat, memperbarui stok, dan menampilkan "Stok berhasil dicatat" |
+| 2 | 	Jika ada jumlah yang kosong atau negatif, data tidak disimpan, kolom yang salah ditandai, dan muncul pesan "Jumlah stok wajib diisi dan tidak boleh negatif" |
+| 3 | 	Jika stok kurang dari atau sama dengan batas minimum, barang berstatus "Menipis" dan pemilik mendapat peringatan. Peringatan yang masih aktif tidak dibuat dua kali |
+| 4 |  	Hanya pemilik yang bisa memilih setuju atau tunda. Jika setuju, jumlah beli harus lebih dari 0. Jika tunda, alasan wajib diisi  
+| 5 |  	Daftar pesanan menampilkan status, tenggat, dan penanda untuk pesanan yang berpotensi terlambat  |
 
 ## 3. Success Metrics
 

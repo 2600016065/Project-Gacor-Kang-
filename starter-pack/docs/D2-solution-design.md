@@ -60,7 +60,48 @@ Input  ──▶  Proses  ──▶  Output
 _[Tempel flowchart di `assets/` dan tulis pseudocode di bawah]_
 
 ```
-[PSEUDOCODE]
+MULAI
+  UNTUK SETIAP barang LAKUKAN
+
+    // Karyawan mencatat stok
+    BACA stok_fisik
+    SELAMA stok_fisik kosong ATAU stok_fisik < 0 LAKUKAN
+      TAMPILKAN "Jumlah stok wajib diisi dan tidak boleh negatif"
+      BACA stok_fisik
+    AKHIR SELAMA
+    SIMPAN tanggal, id_karyawan, id_barang, stok_fisik
+
+    // Sistem mengecek batas minimum
+    JIKA stok_fisik <= stok_minimum MAKA
+      TAMPILKAN "Menipis"
+
+      JIKA belum ada peringatan aktif MAKA
+        KIRIM peringatan KE pemilik
+
+        // Pemilik mengambil keputusan
+        BACA keputusan        // Setuju / Tunda
+        JIKA keputusan = "Setuju" MAKA
+          BACA jumlah_beli    // harus > 0
+          SIMPAN keputusan, jumlah_beli
+
+          // Karyawan membeli dan mengecek barang
+          BELI bahan
+          CEK barang dengan nota
+          BACA jumlah_masuk, biaya_pembelian
+          stok_fisik ← stok_fisik + jumlah_masuk
+          SIMPAN jumlah_masuk, biaya_pembelian, stok_fisik
+        SELAIN ITU
+          BACA alasan_tunda   // wajib diisi
+          SIMPAN keputusan, alasan_tunda
+        AKHIR JIKA
+      AKHIR JIKA
+
+    SELAIN ITU
+      TAMPILKAN "Aman"
+    AKHIR JIKA
+
+  AKHIR UNTUK
+SELESAI
 ```
 
 ## 5. Hasil Validasi Pemilik Usaha

@@ -1,7 +1,7 @@
 # D2 — System & Solution Design
 
-**Project**: Digital Problem Framing Mini Project — [Nama Unit Usaha]
-**Tim**: [Nama anggota] | **Tanggal**: [DD/MM/YYYY] | **Versi**: [v1.0]
+**Project**: Digital Problem Framing Mini Project — Cleanwave Laundry
+**Tim**:  | **Tanggal**: [DD/MM/YYYY] | **Versi**: [v1.0]
 **Template**: TPL-02
 
 > **Petunjuk**: Hapus teks dalam `[...]` setelah diisi.

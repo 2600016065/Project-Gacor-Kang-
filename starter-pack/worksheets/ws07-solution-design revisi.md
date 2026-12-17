@@ -81,7 +81,6 @@ MULAI
     stokFisik ← PERIKSA_STOK_FISIK()
 
    
-MULAI
   // ===== KARYAWAN =====
   // 1. Periksa stok fisik setiap outlet buka
   BACA stok_fisik

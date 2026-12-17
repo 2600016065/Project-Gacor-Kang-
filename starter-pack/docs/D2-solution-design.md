@@ -31,8 +31,10 @@
 
 | Metrik | Baseline (Sekarang) | Target | Cara Mengukur |
 |---|---|---|---|
-| [mis. waktu pencatatan] | [angka] | [angka] | [cara ukur] |
-| [mis. keakuratan data] | [angka] | [angka] | [cara ukur] |
+| Kehabisan Stok | 1 kali/minggu | 0 kali/minggu | Hitung kejadian stok habis tiap minggu |
+| Pencatatan Stok | Stok akhir tidak diketahui | [stok akhir diketahui setiap hari | Cek catatan stok harian |
+| Waktu rekap harian pemilik | 25 menit | 20 menit | Catat lama rekap, konfirmasi ke pemilik |
+| Waktu layanan transaksi | 2 menit | Tetap 2 menit (sudah efisien) | Rata-rata dari 3-5 sampel transaksi |
 
 ## 4. Desain Solusi
 

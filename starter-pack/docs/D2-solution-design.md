@@ -13,7 +13,7 @@
 
 | # | User Story | Prioritas |
 |---|---|---|
-| 1 | Sebagai [peran], saya ingin [fitur] sehingga [manfaat] | [Tinggi/Sedang/Rendah] |
+| 1 | Sebagai pemilik saya ingin Mencatat jumlah stok fisik deterjen, pewangi, parfum, dan plastik setiap hari. sehingga [manfaat] | [Tinggi/Sedang/Rendah] |
 | 2 | | |
 | 3 | | |
 | 4 | *(tambah jika perlu)* | |

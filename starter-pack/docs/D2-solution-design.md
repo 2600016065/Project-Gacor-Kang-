@@ -106,8 +106,8 @@ SELESAI
 
 ## 5. Hasil Validasi Pemilik Usaha
 
-- **Tanggal validasi**: [DD/MM/YYYY]
-- **Feedback pemilik**: [...]
+- **Tanggal validasi**: 11/11/2026
+- **Feedback pemilik**: Seluruh User Story disetujui
 - **Perubahan setelah validasi**: [...]
 
 ---

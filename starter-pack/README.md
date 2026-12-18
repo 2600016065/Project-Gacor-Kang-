@@ -8,7 +8,7 @@
 | Arbain Royyan | 2600016065 | Frame, Test |
 | Clearesta Zaky Edel Irawan | 2600016073 | Define, Reflect |
 | Muhammad ilham | 2600016063 | Design |
-| Sebastianus mita betekeneng | 2600016086 |
+| Sebastianus mita betekeneng | 2600016086 | Build |
 
 > **Aturan**: Tim memakai **rotating phase lead** — tidak ada peran permanen. Setiap anggota memimpin minimal satu fase. Jadwal fase awal ditetapkan di WS01 dan dapat disesuaikan sepanjang semester.
 

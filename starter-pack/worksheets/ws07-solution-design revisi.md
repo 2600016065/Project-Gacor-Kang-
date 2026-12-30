@@ -1,4 +1,4 @@
-<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/d1dba620-4069-4443-a6b5-182bda9581f1" /># **WORKBOOK: LEMBAR KERJA MAHASISWA (WS07)**
+# **WORKBOOK: LEMBAR KERJA MAHASISWA (WS07)**
 
 ## **Simple Solution Design — IPO, Flowchart & Pseudocode**
 

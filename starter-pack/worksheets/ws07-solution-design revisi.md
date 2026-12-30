@@ -1,4 +1,4 @@
-# **WORKBOOK: LEMBAR KERJA MAHASISWA (WS07)**
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/d1dba620-4069-4443-a6b5-182bda9581f1" /># **WORKBOOK: LEMBAR KERJA MAHASISWA (WS07)**
 
 ## **Simple Solution Design — IPO, Flowchart & Pseudocode**
 
@@ -49,7 +49,7 @@ Petakan solusi Anda ke dalam 4 lapisan arsitektur terintegrasi:
 * **Storage**: stok harian dan stok terakhir diperbarui, peringatan baru disimpan.  
 * **Control (Error Handling)**: kalau id tidak terdaftar atau jumlah kurang dari 0, input ditolak dan diminta isi ulang. Barang yang sudah punya peringatan aktif tidak dibuatkan peringatan lagi.
 
-##### **Fitur Fungsional Utama 2: Pemantauan Stok Harian & Peringatan** 
+##### **Fitur Fungsional Utama 2: Persetujuan Pembelian Bahan oleh Pemilik** 
 
 * **Input**: id peringatan, keputusan (setuju/tunda), jumlah beli (kalau setuju), alasan (kalau tunda).  
 * **Processing**: cek peringatan masih menunggu, lalu ubah statusnya jadi "Disetujui" atau "Ditunda".  
